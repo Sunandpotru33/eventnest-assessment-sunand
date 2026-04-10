@@ -1,0 +1,342 @@
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mruby -vsetup -a terminal_log.txt[8Prbenv local 3.2.2[K local 3.2.2[K local 3.2.2[C[C[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2[1P 3.2.2g 3.2.2l 3.2.2o 3.2.2b 3.2.2a 3.2.2l 3.2.2
+[?2004l
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0mrbenv global 3.2.2[11Puby -vsetup -a terminal_log.txt
+[?2004l
+rbenv: setup: command not found
+
+The `setup' command exists in these Ruby versions:
+  3.0.7
+  3.0.7
+  3.0.7
+
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0msetup -a terminal_log.txt[1@b[1@i[1@n[1@.[1P[1@/
+[?2004l
+============================================
+  EventNest — Setup
+============================================
+
+[1/4] Configuring git hooks...
+      Done.
+
+[2/4] Installing dependencies...
+Fetching gem metadata from https://rubygems.org/...........
+Resolving dependencies...
+[32mFetching rake 13.3.1[0m
+[32mInstalling rake 13.3.1[0m
+[32mFetching benchmark 0.5.0[0m
+[32mFetching securerandom 0.4.1[0m
+[32mFetching builder 3.3.0[0m
+[32mFetching logger 1.7.0[0m
+[32mFetching drb 2.2.3[0m
+[32mFetching prism 1.9.0[0m
+[32mFetching cgi 0.5.1[0m
+[32mFetching concurrent-ruby 1.3.6[0m
+[32mFetching base64 0.3.0[0m
+[32mFetching connection_pool 3.0.2[0m
+[32mFetching mutex_m 0.3.0[0m
+[32mFetching bigdecimal 4.1.1[0m
+[32mInstalling builder 3.3.0[0m
+[32mInstalling benchmark 0.5.0[0m
+[32mInstalling securerandom 0.4.1[0m
+[32mFetching erubi 1.13.1[0m
+[32mInstalling drb 2.2.3[0m
+[32mInstalling logger 1.7.0[0m
+[32mFetching racc 1.8.1[0m
+[32mInstalling cgi 0.5.1 with native extensions[0m
+[32mInstalling mutex_m 0.3.0[0m
+[32mInstalling base64 0.3.0[0m
+[32mInstalling connection_pool 3.0.2[0m
+[32mFetching crass 1.0.6[0m
+[32mFetching rack 3.2.6[0m
+[32mFetching nio4r 2.7.5[0m
+[32mFetching websocket-extensions 0.1.5[0m
+[32mInstalling erubi 1.13.1[0m
+[32mFetching zeitwerk 2.7.5[0m
+[32mFetching marcel 1.1.0[0m
+[32mFetching timeout 0.6.1[0m
+[32mInstalling bigdecimal 4.1.1 with native extensions[0m
+[32mInstalling crass 1.0.6[0m
+[32mInstalling websocket-extensions 0.1.5[0m
+[32mFetching mini_mime 1.1.5[0m
+[32mFetching date 3.5.1[0m
+[32mInstalling timeout 0.6.1[0m
+[32mInstalling concurrent-ruby 1.3.6[0m
+[32mInstalling nio4r 2.7.5 with native extensions[0m
+[32mInstalling zeitwerk 2.7.5[0m
+[32mInstalling marcel 1.1.0[0m
+[32mInstalling racc 1.8.1 with native extensions[0m
+[32mFetching bcrypt 3.1.22[0m
+[32mFetching msgpack 1.8.0[0m
+[32mInstalling date 3.5.1 with native extensions[0m
+[32mInstalling mini_mime 1.1.5[0m
+Using bundler 2.4.10
+[32mFetching coderay 1.1.3[0m
+[32mInstalling rack 3.2.6[0m
+[32mInstalling prism 1.9.0 with native extensions[0m
+[32mFetching database_cleaner-core 2.0.1[0m
+[32mInstalling bcrypt 3.1.22 with native extensions[0m
+[32mInstalling msgpack 1.8.0 with native extensions[0m
+[32mFetching prettyprint 0.2.0[0m
+[32mInstalling database_cleaner-core 2.0.1[0m
+[32mInstalling coderay 1.1.3[0m
+[32mFetching erb 6.0.2[0m
+[32mFetching stringio 3.2.0[0m
+[32mInstalling prettyprint 0.2.0[0m
+[32mFetching tsort 0.2.0[0m
+[32mFetching io-console 0.8.2[0m
+[32mInstalling erb 6.0.2 with native extensions[0m
+[32mInstalling tsort 0.2.0[0m
+[32mInstalling stringio 3.2.0 with native extensions[0m
+[32mInstalling io-console 0.8.2 with native extensions[0m
+[32mFetching diff-lcs 1.6.2[0m
+[32mFetching docile 1.4.1[0m
+[32mInstalling docile 1.4.1[0m
+[32mFetching thor 1.5.0[0m
+[32mInstalling diff-lcs 1.6.2[0m
+[32mFetching kaminari-core 1.2.2[0m
+[32mFetching method_source 1.1.0[0m
+[32mInstalling thor 1.5.0[0m
+[32mInstalling kaminari-core 1.2.2[0m
+[32mFetching pg 1.6.3 (x86_64-linux)[0m
+[32mFetching rspec-support 3.13.7[0m
+[32mInstalling method_source 1.1.0[0m
+[32mFetching simplecov-html 0.13.2[0m
+[32mInstalling rspec-support 3.13.7[0m
+[32mFetching simplecov_json_formatter 0.1.4[0m
+[32mFetching jwt 2.10.2[0m
+[32mFetching redis-client 0.28.0[0m
+[32mInstalling simplecov-html 0.13.2[0m
+[32mInstalling simplecov_json_formatter 0.1.4[0m
+[32mFetching websocket-driver 0.8.0[0m
+[32mInstalling redis-client 0.28.0[0m
+[32mFetching net-protocol 0.2.2[0m
+[32mInstalling jwt 2.10.2[0m
+[32mFetching rack-session 2.1.2[0m
+[32mFetching rack-test 2.2.0[0m
+[32mInstalling websocket-driver 0.8.0 with native extensions[0m
+[32mInstalling net-protocol 0.2.2[0m
+[32mFetching rackup 2.3.1[0m
+[32mInstalling rack-session 2.1.2[0m
+[32mFetching rack-cors 2.0.2[0m
+[32mInstalling rack-test 2.2.0[0m
+[32mFetching pp 0.6.3[0m
+[32mInstalling rackup 2.3.1[0m
+[32mInstalling rack-cors 2.0.2[0m
+[32mFetching aasm 5.5.2[0m
+[32mFetching i18n 1.14.8[0m
+[32mInstalling pp 0.6.3[0m
+[32mFetching tzinfo 2.0.6[0m
+[32mFetching nokogiri 1.19.2 (x86_64-linux-gnu)[0m
+[32mFetching rspec-core 3.13.6[0m
+[32mInstalling aasm 5.5.2[0m
+[32mInstalling i18n 1.14.8[0m
+[32mInstalling tzinfo 2.0.6[0m
+[32mFetching rspec-expectations 3.13.5[0m
+[32mFetching rspec-mocks 3.13.8[0m
+[32mFetching simplecov 0.22.0[0m
+[32mInstalling pg 1.6.3 (x86_64-linux)[0m
+[32mInstalling rspec-expectations 3.13.5[0m
+[32mInstalling rspec-core 3.13.6[0m
+[32mInstalling simplecov 0.22.0[0m
+[32mInstalling rspec-mocks 3.13.8[0m
+[32mFetching sidekiq 7.3.9[0m
+Using net-pop 0.1.2
+[32mFetching net-smtp 0.5.1[0m
+[32mFetching faker 3.6.1[0m
+[32mInstalling net-smtp 0.5.1[0m
+[32mInstalling sidekiq 7.3.9[0m
+[32mInstalling faker 3.6.1[0m
+[32mInstalling nokogiri 1.19.2 (x86_64-linux-gnu)[0m
+[32mFetching loofah 2.25.1[0m
+[32mInstalling loofah 2.25.1[0m
+[32mFetching rails-html-sanitizer 1.7.0[0m
+[32mFetching reline 0.6.3[0m
+[32mFetching puma 6.6.1[0m
+[32mInstalling rails-html-sanitizer 1.7.0[0m
+[32mInstalling reline 0.6.3[0m
+[32mFetching pry 0.16.0[0m
+[32mInstalling puma 6.6.1 with native extensions[0m
+[32mInstalling pry 0.16.0[0m
+[32mFetching pry-rails 0.3.11[0m
+[32mInstalling pry-rails 0.3.11[0m
+[32mFetching bootsnap 1.23.0[0m
+[32mInstalling bootsnap 1.23.0 with native extensions[0m
+[32mFetching net-imap 0.6.3[0m
+[32mFetching psych 5.3.1[0m
+[32mInstalling psych 5.3.1 with native extensions[0m
+[32mInstalling net-imap 0.6.3[0m
+[32mFetching mail 2.9.0[0m
+[32mInstalling mail 2.9.0[0m
+[32mFetching rdoc 7.2.0[0m
+[32mInstalling rdoc 7.2.0[0m
+[32mFetching irb 1.17.0[0m
+[32mFetching minitest 6.0.3[0m
+[32mInstalling minitest 6.0.3[0m
+[32mFetching activesupport 7.1.6[0m
+[32mInstalling irb 1.17.0[0m
+[32mFetching debug 1.11.1[0m
+[32mInstalling activesupport 7.1.6[0m
+[32mInstalling debug 1.11.1 with native extensions[0m
+[32mFetching factory_bot 6.5.6[0m
+[32mFetching rails-dom-testing 2.3.0[0m
+[32mFetching globalid 1.3.0[0m
+[32mFetching activemodel 7.1.6[0m
+[32mFetching shoulda-matchers 5.3.0[0m
+[32mInstalling rails-dom-testing 2.3.0[0m
+[32mFetching actionview 7.1.6[0m
+[32mInstalling globalid 1.3.0[0m
+[32mFetching activejob 7.1.6[0m
+[32mInstalling factory_bot 6.5.6[0m
+[32mInstalling activemodel 7.1.6[0m
+[32mInstalling shoulda-matchers 5.3.0[0m
+[32mFetching activerecord 7.1.6[0m
+[32mInstalling activejob 7.1.6[0m
+[32mInstalling actionview 7.1.6[0m
+[32mFetching actionpack 7.1.6[0m
+[32mFetching jbuilder 2.14.1[0m
+[32mFetching kaminari-actionview 1.2.2[0m
+[32mInstalling kaminari-actionview 1.2.2[0m
+[32mInstalling jbuilder 2.14.1[0m
+[32mInstalling activerecord 7.1.6[0m
+[32mInstalling actionpack 7.1.6[0m
+[32mFetching actioncable 7.1.6[0m
+[32mFetching actionmailer 7.1.6[0m
+[32mFetching railties 7.1.6[0m
+[32mFetching database_cleaner-active_record 2.2.2[0m
+[32mFetching activestorage 7.1.6[0m
+[32mFetching kaminari-activerecord 1.2.2[0m
+[32mFetching ransack 4.4.0[0m
+[32mInstalling actioncable 7.1.6[0m
+[32mInstalling actionmailer 7.1.6[0m
+[32mInstalling database_cleaner-active_record 2.2.2[0m
+[32mInstalling kaminari-activerecord 1.2.2[0m
+[32mInstalling activestorage 7.1.6[0m
+[32mFetching kaminari 1.2.2[0m
+[32mInstalling railties 7.1.6[0m
+[32mFetching actionmailbox 7.1.6[0m
+[32mFetching actiontext 7.1.6[0m
+[32mInstalling ransack 4.4.0[0m
+[32mInstalling kaminari 1.2.2[0m
+[32mInstalling actionmailbox 7.1.6[0m
+[32mFetching factory_bot_rails 6.5.1[0m
+[32mFetching rspec-rails 6.1.5[0m
+[32mInstalling actiontext 7.1.6[0m
+[32mFetching rails 7.1.6[0m
+[32mInstalling factory_bot_rails 6.5.1[0m
+[32mInstalling rails 7.1.6[0m
+[32mInstalling rspec-rails 6.1.5[0m
+rbenv: cannot rehash: /home/developer/.rbenv/shims/.rbenv-shim exists
+[32mBundle complete! 20 Gemfile dependencies, 103 gems now installed.[0m
+[32mUse `bundle info [gemname]` to see where a bundled gem is installed.[0m
+
+[3/4] Setting up database...
+connection to server at "127.0.0.1", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+Couldn't create 'eventnest_development' database. Please check your configuration.
+bin/rails aborted!
+ActiveRecord::ConnectionNotEstablished: connection to server at "127.0.0.1", port 5432 failed: Connection refused (ActiveRecord::ConnectionNotEstablished)
+	Is the server running on that host and accepting TCP/IP connections?
+
+
+Caused by:
+PG::ConnectionBad: connection to server at "127.0.0.1", port 5432 failed: Connection refused (PG::ConnectionBad)
+	Is the server running on that host and accepting TCP/IP connections?
+
+Tasks: TOP => db:create
+(See full trace by running task with --trace)
+[?2004h[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-sunand[0m(main)[22m[37m$ [0m
+[K
+[1m[32mdeveloper@developer-ThinkPad[22m[37m:[1m[34m~/Projects/eventnest-assessment-su
+
+
+developer@developer-ThinkPad:~/Projects/eventnest-assessment-sunand(main)$ bundle exec rspec
+DEPRECATION WARNING: Your `secret_key_base` is configured in `Rails.application.secrets`, which is deprecated in favor of `Rails.application.credentials` and will be removed in Rails 7.2. (called from <top (required)> at /home/developer/Projects/eventnest-assessment-sunand/config/environment.rb:3)
+...................2026-04-10T10:11:40.878Z pid=81927 tid=1u1z INFO: Sidekiq 7.3.9 connecting to Redis with options {:size=>10, :pool_name=>"internal", :url=>nil}
+..........
+
+Finished in 1.15 seconds (files took 0.84306 seconds to load)
+29 examples, 0 failures
