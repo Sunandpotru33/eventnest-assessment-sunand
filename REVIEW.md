@@ -7,6 +7,48 @@ category: Security
 severity: Critical
 short description: User can choose their own role during registration. It should default to 'customer' to prevent privilege escalation.
 
+    ### Proof
+
+    ```bash
+    curl --location 'http://localhost:3000/api/v1/auth/register' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+        "email": "sunand@example.com",
+        "role": "admin",
+        "name": "Sunand",
+        "password": "password123"
+    }'
+    ```
+
+    #### Output
+    Before:
+
+    ```json
+    {
+        "token": "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NzU5MDc0NzF9.EnucGctSFHcxHo-sFiZkVrwFPe1JYvREPUEtYATG_HU",
+        "user": {
+            "id": 6,
+            "name": "Sunand",
+            "email": "sunand@example.com",
+            "role": "admin"
+        }
+    }
+    ```
+
+    After:
+
+    ```json
+      {
+      "token": "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3LCJleHAiOjE3NzU5MDc2MzJ9.QoUspxjnQQfk5jbEdnk0pdrLsXISbWHQtFE5zCl4RNo",
+      "user": {
+          "id": 7,
+          "name": "Sunand",
+          "email": "sunandanother@example.com",
+          "role": "attendee"
+      }
+    }
+    ```
+
 2) Potential SQL Injection in Event Search
 location: app/controllers/api/v1/events_controller.rb:10 (search logic)
 category: Security

@@ -4,6 +4,7 @@ class User < ApplicationRecord
   has_many :events
   has_many :orders
 
+  before_validation :set_default_role, on: :create
   validates :email, presence: true, uniqueness: true
   validates :name, presence: true
   validates :role, inclusion: { in: %w[organizer attendee admin] }
@@ -25,5 +26,11 @@ class User < ApplicationRecord
       { user_id: id, exp: 24.hours.from_now.to_i },
       Rails.application.secret_key_base
     )
+  end
+
+  private
+
+  def set_default_role
+    self.role ||= "attendee"
   end
 end
