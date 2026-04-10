@@ -340,3 +340,16 @@ DEPRECATION WARNING: Your `secret_key_base` is configured in `Rails.application.
 
 Finished in 1.15 seconds (files took 0.84306 seconds to load)
 29 examples, 0 failures
+
+
+developer@developer-ThinkPad:~/Projects/eventnest-assessment-sunand(main)$ rails db:migrate
+== 20260410114424 CreateBookmark: migrating ===================================
+-- create_table(:bookmarks)
+   -> 0.0199s
+== 20260410114424 CreateBookmark: migrated (0.0201s) ==========================
+
+developer@developer-ThinkPad:~/Projects/eventnest-assessment-sunand(main)$ 
+
+
+
+

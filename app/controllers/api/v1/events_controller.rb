@@ -47,8 +47,7 @@ module Api
 
       def show
         event = Event.find(params[:id])
-
-        render json: {
+        response = {
           id: event.id,
           title: event.title,
           description: event.description,
@@ -73,6 +72,9 @@ module Api
             }
           }
         }
+        response.merge!(bookmarks_count: event.bookmarks.count) if current_user.present? && current_user.id == event.user_id
+
+        render json: response
       end
 
       def create

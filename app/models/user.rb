@@ -3,6 +3,7 @@ class User < ApplicationRecord
 
   has_many :events
   has_many :orders
+  has_many :bookmarks, dependent: :destroy
 
   before_validation :set_default_role, on: :create
   validates :email, presence: true, uniqueness: true
